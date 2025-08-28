@@ -1,0 +1,13 @@
+{
+    "dashboard": { "name": "Dashboard", "text": "Welcome back." },
+    "e-books": { "name": "E-Books", "text": "E-book access as an added value for members." },
+    "upload": { "name": "E-Books", "text": "E-book access as an added value for members." },
+    "network-data": {
+        "name": "Network Data",
+        "text": "View detailed network statistics and member information across all levels"
+    },
+    "network-tree": {
+        "name": "Network Tree",
+        "text": "You can see the Matrix 2 Tree for each user."
+    }
+}

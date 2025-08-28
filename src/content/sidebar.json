@@ -1,0 +1,6 @@
+[
+    { "name": "Dashboard", "link": "/account/dashboard", "img": "/images/svg/dashboard.svg" },
+    { "name": "E-Books", "link": "/account/e-books", "img": "/images/svg/e-book.svg" },
+    { "name": "Network Data", "link": "/account/network-data", "img": "/images/svg/people.svg" },
+    { "name": "Network Tree", "link": "/account/network-tree", "img": "/images/svg/network.svg" }
+]

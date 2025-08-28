@@ -1,0 +1,32 @@
+[
+    {
+        "name": "E-Book Repository",
+        "description": "Access and share valuable crypto knowledge through our extensive e-book collection.",
+        "img": "e-book"
+    },
+    {
+        "name": "2x Matrix System",
+        "description": "Earn through our innovative referral system with multiple income streams.",
+        "img": "matrix"
+    },
+    {
+        "name": "Level Upgrades",
+        "description": "Progress through levels to unlock higher earning potential and benefits.",
+        "img": "upgrade"
+    },
+    {
+        "name": "Share Your Referral",
+        "description": "Participate in decentralized decision-making through voting.",
+        "img": "referral"
+    },
+    {
+        "name": "Easy to Operate",
+        "description": "Digitally tokenize real-world assets for efficient management.",
+        "img": "tokenize"
+    },
+    {
+        "name": "Claim Your Royalty",
+        "description": "Exchange data seamlessly between applications for collaboration.",
+        "img": "royalty"
+    }
+]

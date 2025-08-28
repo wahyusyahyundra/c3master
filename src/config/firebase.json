@@ -1,0 +1,9 @@
+{
+    "apiKey": "AIzaSyCm7nY27aHqBeetsb5o4jhlRrNO-2NZGbg",
+    "authDomain": "c3-community.firebaseapp.com",
+    "databaseURL": "https://c3-community-default-rtdb.firebaseio.com",
+    "projectId": "c3-community",
+    "storageBucket": "c3-community.firebasestorage.app",
+    "messagingSenderId": "408469570419",
+    "appId": "1:408469570419:web:24cc686d21d472532cbb06"
+}
